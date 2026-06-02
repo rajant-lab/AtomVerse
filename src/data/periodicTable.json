@@ -1,0 +1,162 @@
+[
+  {
+    "number": 1,
+    "symbol": "H",
+    "name": "Hydrogen",
+    "mass": 1.008,
+    "config": "1s¹",
+    "fact": "Hydrogen is the most abundant chemical substance in the universe."
+  },
+  {
+    "number": 2,
+    "symbol": "He",
+    "name": "Helium",
+    "mass": 4.0026,
+    "config": "1s²",
+    "fact": "Helium is the second lightest and second most abundant element in the observable universe."
+  },
+  {
+    "number": 3,
+    "symbol": "Li",
+    "name": "Lithium",
+    "mass": 6.94,
+    "config": "[He] 2s¹",
+    "fact": "Lithium is the lightest metal and the lightest solid element."
+  },
+  {
+    "number": 4,
+    "symbol": "Be",
+    "name": "Beryllium",
+    "mass": 9.0122,
+    "config": "[He] 2s²",
+    "fact": "Beryllium is a steel-gray, strong, lightweight and brittle alkaline earth metal."
+  },
+  {
+    "number": 5,
+    "symbol": "B",
+    "name": "Boron",
+    "mass": 10.81,
+    "config": "[He] 2s² 2p¹",
+    "fact": "Boron is essential for the cell walls of all plants."
+  },
+  {
+    "number": 6,
+    "symbol": "C",
+    "name": "Carbon",
+    "mass": 12.011,
+    "config": "[He] 2s² 2p²",
+    "fact": "Carbon is the foundation of life and can form diamonds under high pressure."
+  },
+  {
+    "number": 7,
+    "symbol": "N",
+    "name": "Nitrogen",
+    "mass": 14.007,
+    "config": "[He] 2s² 2p³",
+    "fact": "Nitrogen makes up about 78% of Earth's atmosphere."
+  },
+  {
+    "number": 8,
+    "symbol": "O",
+    "name": "Oxygen",
+    "mass": 15.999,
+    "config": "[He] 2s² 2p⁴",
+    "fact": "Oxygen is the third most abundant element in the universe by mass."
+  },
+  {
+    "number": 9,
+    "symbol": "F",
+    "name": "Fluorine",
+    "mass": 18.998,
+    "config": "[He] 2s² 2p⁵",
+    "fact": "Fluorine is the most reactive chemical element and the most electronegative."
+  },
+  {
+    "number": 10,
+    "symbol": "Ne",
+    "name": "Neon",
+    "mass": 20.180,
+    "config": "[He] 2s² 2p⁶",
+    "fact": "Neon is chemically inert and forms no uncharged chemical compounds."
+  },
+  {
+    "number": 11,
+    "symbol": "Na",
+    "name": "Sodium",
+    "mass": 22.990,
+    "config": "[Ne] 3s¹",
+    "fact": "Sodium is a soft, silvery-white, highly reactive alkali metal."
+  },
+  {
+    "number": 12,
+    "symbol": "Mg",
+    "name": "Magnesium",
+    "mass": 24.305,
+    "config": "[Ne] 3s²",
+    "fact": "Magnesium is the ninth most abundant element in the universe."
+  },
+  {
+    "number": 13,
+    "symbol": "Al",
+    "name": "Aluminium",
+    "mass": 26.982,
+    "config": "[Ne] 3s² 3p¹",
+    "fact": "Aluminium is the most abundant metal in the Earth's crust."
+  },
+  {
+    "number": 14,
+    "symbol": "Si",
+    "name": "Silicon",
+    "mass": 28.085,
+    "config": "[Ne] 3s² 3p²",
+    "fact": "Silicon is a hard, brittle crystalline solid with a blue-grey metallic lustre."
+  },
+  {
+    "number": 15,
+    "symbol": "P",
+    "name": "Phosphorus",
+    "mass": 30.974,
+    "config": "[Ne] 3s² 3p³",
+    "fact": "Phosphorus exists in two main forms: white phosphorus and red phosphorus."
+  },
+  {
+    "number": 16,
+    "symbol": "S",
+    "name": "Sulfur",
+    "mass": 32.06,
+    "config": "[Ne] 3s² 3p⁴",
+    "fact": "Sulfur is an essential element for all life, but almost always in the form of organosulfur compounds or metal sulfides."
+  },
+  {
+    "number": 17,
+    "symbol": "Cl",
+    "name": "Chlorine",
+    "mass": 35.45,
+    "config": "[Ne] 3s² 3p⁵",
+    "fact": "Chlorine is a yellow-green gas at room temperature and is extremely reactive."
+  },
+  {
+    "number": 18,
+    "symbol": "Ar",
+    "name": "Argon",
+    "mass": 39.948,
+    "config": "[Ne] 3s² 3p⁶",
+    "fact": "Argon is the third most abundant gas in Earth's atmosphere."
+  },
+  {
+    "number": 19,
+    "symbol": "K",
+    "name": "Potassium",
+    "mass": 39.098,
+    "config": "[Ar] 4s¹",
+    "fact": "Potassium is a silvery-white metal that is soft enough to be cut with a knife with little force."
+  },
+  {
+    "number": 20,
+    "symbol": "Ca",
+    "name": "Calcium",
+    "mass": 40.078,
+    "config": "[Ar] 4s²",
+    "fact": "Calcium is the most abundant metal and the fifth-most abundant element in the human body."
+  }
+]

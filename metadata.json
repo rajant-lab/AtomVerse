@@ -1,0 +1,5 @@
+{
+  "name": "AtomVerse — Interactive Atomic Simulation Explorer",
+  "description": "A hyper-realistic 3D atomic simulation explorer built with Three.js and React. Explore the periodic table and visualize atoms in cinematic detail.",
+  "requestFramePermissions": []
+}
